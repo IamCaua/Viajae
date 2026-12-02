@@ -1,2 +1,17 @@
-# Viajae
-O Viajaê é um aplicativo que ajuda quem chega em uma cidade a conhecer pontos turísticos: ele permite fotografar os locais com a câmera do celular, ver as fotos registradas de cada ponto e conversar em um bate-papo sobre a experiência da visita.
+# Viajaê — Fotos e Bate-papo
+
+App em React Native (Expo Snack) para quem chega em uma cidade e quer conhecer pontos turísticos.
+
+## Funcionalidades
+- Lista de pontos turísticos (e opção de adicionar novos)
+- Tela do ponto com descrição, galeria de fotos e bate-papo sobre a experiência
+- Câmera (`expo-camera`) para registrar momentos no local, com tratamento de permissão negada
+
+## Tecnologia nativa
+Câmera — `expo-camera`
+
+## Navegação
+Navegação entre 3 telas (Home → Ponto → Câmera) controlada por estado no `App.js`, com botão Voltar e suporte ao botão voltar do Android.
+
+## Link do Snack
+(cole aqui o link após clicar em Save)
