@@ -14,4 +14,4 @@ Câmera — `expo-camera`
 Navegação entre 3 telas (Home → Ponto → Câmera) controlada por estado no `App.js`, com botão Voltar e suporte ao botão voltar do Android.
 
 ## Link do Snack
-(cole aqui o link após clicar em Save)
+https://snack.expo.dev/@iamcaua777/viajae
